@@ -1,0 +1,14 @@
+PROJECT LOG: Fold-Down Wall Bed Configurator
+=============================================
+
+2026-12-05  Project started.
+2026-12-05  Wrote project brief (overview, features, architecture, phases, risks).
+2026-12-05  Gathered reference images of Murphy / fold-down wall beds.
+2026-12-05  Built first site mockup: hero configurator (part color swatches,
+            closed/open toggle), model cards (Twin, Full, Queen), room-fit check.
+2026-12-05  Created README.md and log.txt for GitHub backup.
+
+NEXT
+- Collect real dimensions, CAD/3D files, and finish lists.
+- Create GitHub repo and push these files.
+- Build MVP (gallery + 3D viewer + per-part colors).
